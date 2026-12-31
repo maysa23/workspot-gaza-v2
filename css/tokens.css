@@ -1,55 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
+
 :root {
-  /* Colors */
-  --bg-canvas: #f8f6f1;
-  --bg-surface: #ffffff;
-  --bg-subtle: #efeae0;
-  --bg-muted: #e5dfd3;
-
-  --text-primary: #1c2321;
-  --text-secondary: #4e5a56;
-  --text-muted: #76827d;
-
-  --accent-primary: #2d6a4f;
-  --accent-primary-hover: #23543e;
-  --accent-primary-soft: #e6f2ec;
-
-  --accent-amber: #d97706;
-  --accent-amber-soft: #fef3c7;
-
-  --border-subtle: rgba(28, 35, 33, 0.1);
-  --border-strong: rgba(28, 35, 33, 0.2);
-
-  /* Typography */
-  --font-display: "Readex Pro", "Cairo", system-ui, sans-serif;
-  --font-body: "Cairo", "Readex Pro", system-ui, sans-serif;
-
-  --text-xs: 0.75rem;
-  --text-sm: 0.875rem;
-  --text-base: 1rem;
-  --text-lg: 1.1875rem;
-  --text-xl: 1.5rem;
-  --text-2xl: clamp(1.85rem, 3.5vw, 2.75rem);
-
-  /* Spacing & Radius */
-  --space-1: 0.25rem;
-  --space-2: 0.5rem;
-  --space-3: 0.75rem;
-  --space-4: 1rem;
-  --space-6: 1.5rem;
-  --space-8: 2rem;
-  --space-12: 3rem;
-
-  --radius-sm: 8px;
-  --radius-md: 14px;
-  --radius-lg: 20px;
-  --radius-pill: 999px;
-
-  /* Elevation */
-  --shadow-soft: 0 8px 24px -12px rgba(28, 35, 33, 0.12);
-  --shadow-card: 0 1px 2px rgba(28, 35, 33, 0.05), 0 10px 28px -18px rgba(28, 35, 33, 0.16);
-
-  /* Motion */
-  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
-  --duration-fast: 160ms;
-  --duration-base: 260ms;
+  --primary: #0f766e;        /* أخضر زمردي داكن واحترافي */
+  --primary-hover: #0d9488;
+  --accent: #f59e0b;         /* ذهبي دافئ للتنبيهات والأزرار المميزة */
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --success: #10b981;
+  --danger: #ef4444;
+  --radius: 14px;
+  --shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.08);
+  --font: 'Cairo', system-ui, -apple-system, sans-serif;
 }
